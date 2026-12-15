@@ -1,0 +1,7 @@
+{
+  "name": "standalone-pyro-slime",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Autonomous desktop pyro slime",
+  "main": "src/main.cjs"
+}

@@ -1,0 +1,4 @@
+standalone-pet/dist-*/
+standalone-pet/node_modules/
+standalone-pet/.tools/standalone-pet/dist/
+standalone-pet/dist/

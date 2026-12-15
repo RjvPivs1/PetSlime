@@ -1,0 +1,1 @@
+failed: Error: Missing dependency: agent-gw >= 0.2.6. Install it by running: python3 scripts/image_generation_tool.py ensure-deps

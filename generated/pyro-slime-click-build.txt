@@ -1,0 +1,1 @@
+{"output": "C:\\Users\\dsavenko\\Documents\\kimi\\tasks\\2026-12-14\\15-53-36-5eb08b9e\\pets\\pyro-slime", "size": {"width": 2048, "height": 2592}, "sourceBoards": 1, "addedState": "click_bounce", "extractionMethod": "connected-components"}

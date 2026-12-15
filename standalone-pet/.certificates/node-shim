@@ -1,0 +1,2 @@
+#!/bin/sh
+exec "$KIMI_DESKTOP_RUNTIME_NODE" "$KIMI_DESKTOP_PROCESS_RUNNER" "d769a6fb-927e-4be2-9af8-fbeea491e661" "$(basename "$0")" "$@"

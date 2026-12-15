@@ -1,0 +1,11 @@
+Using the approved character reference for identity, create one single-row animation board on a fully transparent background (alpha 0), with no painted checkerboard.
+
+Preserve exactly the same approved small orange-red Pyro Slime in all seven poses: identical smooth dome-shaped silhouette, large amber-and-gold oval eyes, rounded proportions, glossy translucent gelatinous material, palette, and art style. Absolutely no flames, spikes, smoke, sparks, accessories, limbs, mouth, or props.
+
+Treat the canvas as eight equal vertical slots with evenly spaced centers. Leave the first, leftmost slot completely empty: only fully transparent pixels (alpha 0), with no character, body part, effect, shadow, label, border, or other generated content. Place exactly seven complete full-body poses in slots 2–8 without shifting them left. The row is a time-ordered seven-frame custom click_bounce animation.
+
+Show one connected cheerful reaction to being clicked: pose 1 begins in the exact neutral baseline; pose 2 compresses downward in anticipation; pose 3 stretches upward and leaves the ground in a small hop; pose 4 reaches the high point with a joyful lively body wobble and bright open eyes; pose 5 descends toward the ground; pose 6 lands with a soft wide squash; pose 7 settles back into the exact neutral baseline. Keep the full body and rounded top visible in every frame, with no cropping. The body may change height and baseline only as required by the hop and landing.
+
+Keep every visible character pixel inside its assigned slot and away from the outer canvas edge. Keep generous fully transparent gutters between poses. Every adjacent pair must be separated by one continuous, unbroken strip of fully transparent pixels (alpha 0), at least 24 pixels wide at 2K output. Poses must never touch, cross, merge, or overlap—not even at one antialiased edge. If an action becomes too wide, shrink all seven poses uniformly or reduce motion amplitude. Do not draw divider lines, borders, cells, panels, a visible grid, motion lines, text, labels, shadows, reflections, dust, noise, detached effects, or extra characters.
+
+Preserve clean antialiased character edges and real alpha transparency. Generate a 2048×1152 PNG with real alpha transparency.

@@ -1,0 +1,28 @@
+{
+  "base-actions": {
+    "size": [
+      2048,
+      1152
+    ],
+    "alpha_extrema": [
+      0,
+      254
+    ],
+    "transparent_percent": 62.61,
+    "source_bytes": 3092139,
+    "inspection_bytes": 2220949
+  },
+  "interaction-idle-actions": {
+    "size": [
+      2048,
+      1152
+    ],
+    "alpha_extrema": [
+      0,
+      254
+    ],
+    "transparent_percent": 63.1,
+    "source_bytes": 3095011,
+    "inspection_bytes": 2229926
+  }
+}

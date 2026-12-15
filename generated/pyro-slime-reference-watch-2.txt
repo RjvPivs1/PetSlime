@@ -1,0 +1,1 @@
+failed: Error generating image: Transport error calling POST /v1/tools: HTTPSConnectionPool(host='agent-gw.kimi.com', port=443): Max retries exceeded with url: /coding/v1/tools (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))

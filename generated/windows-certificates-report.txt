@@ -1,0 +1,1 @@
+Exported 40 certificates to C:\Users\dsavenko\Documents\kimi\tasks\2026-12-14\15-53-36-5eb08b9e\generated\windows-root-ca.pem

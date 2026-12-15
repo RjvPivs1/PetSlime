@@ -1,0 +1,2 @@
+Job log: C:\Users\dsavenko\AppData\Local\Temp\image_generation-job-socrv55t\worker.log
+Job PID file: C:\Users\dsavenko\AppData\Local\Temp\image_generation-job-socrv55t\worker.pid
